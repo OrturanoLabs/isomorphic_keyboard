@@ -1,8 +1,9 @@
 # Bill of materials (rev A, per tile)
 
 Source: `hardware/fabrication/rev-a/bom.csv`, exported from the rev-A schematic and kept
-unchanged as the record of what was ordered. The values below were corrected where the
-symbol value disagreed with the ordered part (see [electrical](../architecture/electrical.md)).
+unchanged. The project owner confirmed that the parts were bought from Mouser using
+this BOM. Its MPN column is the as-built reference; the schematic values were
+placeholders (see [electrical](../architecture/electrical.md)).
 
 | Refs | Qty | Part | MPN (rev A) | Footprint |
 |---|---|---|---|---|
@@ -31,7 +32,7 @@ The rev-A PCB uses the KiCad `MSOP-8_3x3mm_P0.65mm` footprint for the DCT-packag
 Rev B will define fields for MPN, manufacturer and alternates on every symbol, and export
 the BOM with `kicad-cli` (see [assembly](assembly.md)).
 
-## Identifying the mounted logic parts
+## Inspecting individual boards
 
 Small packages carry a short marking code instead of the part name. The codes below come
 from the TI datasheets (package option addendum, fetched 2026-09-27). The marking may
@@ -40,7 +41,7 @@ carry an extra date/lot character. Read it with a magnifier or a phone macro pho
 - U101, U104, U107 and U109 are on the **bottom** of the logic board;
 - the other ICs are on the top, under the key board.
 
-| Ref | Ordered part (rev A) | Marking if ordered part | Marking if the symbol value was fitted instead |
+| Ref | Fitted part (rev A BOM) | Expected marking | Placeholder family marking (if found during inspection) |
 |---|---|---|---|
 | U101 | 74LVC2G126DCTRG4 | `C26` | 74AUC2G126: `U26` |
 | U102 | SN74LVC2G08IDCTRQ1 | automotive part, check its own datasheet | 74AUC2G08: `U08` |

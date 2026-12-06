@@ -14,8 +14,8 @@ Source: `hardware/kicad/tile/isomorphic_tile.kicad_sch` with the hierarchical sh
 
 ## Logic parts
 
-The symbol values and the ordered part numbers disagree in rev A. Until the chip markings
-of a built tile have been checked, treat the **MPN column** as the intended part.
+Rev A was assembled with the parts ordered from Mouser using the rev-A BOM. The
+**MPN column** identifies the fitted parts; the schematic values were placeholders.
 
 | Ref | Function | Symbol value (rev A) | MPN (rev A BOM) |
 |---|---|---|---|

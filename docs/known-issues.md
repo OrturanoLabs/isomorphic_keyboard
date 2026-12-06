@@ -19,8 +19,9 @@ candidates for a later firmware release.
 
 ## Hardware (rev A)
 
-- The symbol values do not match the ordered parts (74AUC/74HC/74LS vs 74LVC/SN74HC).
-  74AUC is not rated for 3.3 V. Check the chip markings on a built tile.
+- Rev-A schematic values were placeholders. The project owner confirmed that the
+  [fab BOM's MPNs](../hardware/fabrication/rev-a/bom.csv) identify the parts bought
+  and used; use those MPNs for electrical analysis.
 - There is no series termination on the inter-board drivers, and decoupling is limited.
   See [electrical](architecture/electrical.md).
 - The ERC reports 4 errors `power_pin_not_driven`, because there is no PWR_FLAG on
