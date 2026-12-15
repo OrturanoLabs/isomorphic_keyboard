@@ -24,6 +24,7 @@ _autosave-*
 production/
 
 # --- Tools / local ---
+.DS_Store
 tools/containers/*/cache/
 __pycache__/
 *.pyc
