@@ -642,6 +642,12 @@
           "label": "Link",
           "name": "Link",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -692,7 +698,7 @@
         "uuid": "2a6329ec-b0e8-4012-8f5a-476608b8b2cc"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR168-169,D1-2,R1-2",
     "variants": []
   },
   "sheets": [

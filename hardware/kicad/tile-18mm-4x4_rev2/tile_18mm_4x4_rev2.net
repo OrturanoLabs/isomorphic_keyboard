@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/diego/Documenti/git/isomorphic_keyboard/hardware/kicad/tile-18mm-4x4_rev2/tile_18mm_2l.kicad_sch")
-		(date "2026-12-21T18:56:32")
+		(date "2026-12-22T01:56:22")
 		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
@@ -6338,6 +6338,126 @@
 				)
 			)
 		)
+		(comp
+			(ref "D1")
+			(value "LED")
+			(footprint "LED_SMD:LED_0603_1608Metric")
+			(datasheet "kicad-embed://APHD1608LCGCK.pdf")
+			(description "Light emitting diode")
+			(fields
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "Link") "https://www.mouser.it/it/ProductDetail/Kingbright/APHD1608LCGCK")
+				(field
+					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
+				(field
+					(name "Datasheet") "kicad-embed://APHD1608LCGCK.pdf")
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "Link")
+				(value "https://www.mouser.it/it/ProductDetail/Kingbright/APHD1608LCGCK")
+			)
+			(property
+				(name "Sheetname")
+				(value "power")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/tile/power/")
+				(tstamps "/07e251ec-a89a-41e0-b307-1d6ec78f24c5/9a558694-86a7-4e5b-949e-b5a09151abcf/")
+			)
+			(tstamps "a239258c-b32b-4786-9912-7122e33066aa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "power")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/tile/power/")
+				(tstamps "/07e251ec-a89a-41e0-b307-1d6ec78f24c5/9a558694-86a7-4e5b-949e-b5a09151abcf/")
+			)
+			(tstamps "1f6108b2-f312-41fb-8d35-9f686fbc7e93")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
 	)
 	(groups)
 	(variants)
@@ -7150,6 +7270,44 @@
 		)
 		(libpart
 			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
 			(part "R")
 			(description "Resistor")
 			(footprints
@@ -7262,9 +7420,9 @@
 			(name "/keyboard/BTNs1")
 			(class "Default")
 			(node
-				(ref "J116")
-				(pin "3")
-				(pinfunction "Pin_3_3")
+				(ref "J113")
+				(pin "1")
+				(pinfunction "Pin_1_1")
 				(pintype "passive")
 			)
 			(node
@@ -7278,9 +7436,9 @@
 			(name "/keyboard/BTNs2")
 			(class "Default")
 			(node
-				(ref "J116")
-				(pin "4")
-				(pinfunction "Pin_4_4")
+				(ref "J115")
+				(pin "1")
+				(pinfunction "Pin_1_1")
 				(pintype "passive")
 			)
 			(node
@@ -7294,9 +7452,9 @@
 			(name "/keyboard/BTNs3")
 			(class "Default")
 			(node
-				(ref "J115")
-				(pin "1")
-				(pinfunction "Pin_1_1")
+				(ref "J113")
+				(pin "2")
+				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
@@ -7326,7 +7484,7 @@
 			(name "/keyboard/BTNs5")
 			(class "Default")
 			(node
-				(ref "J115")
+				(ref "J113")
 				(pin "3")
 				(pinfunction "Pin_3_3")
 				(pintype "passive")
@@ -7358,7 +7516,7 @@
 			(name "/keyboard/BTNs7")
 			(class "Default")
 			(node
-				(ref "J114")
+				(ref "J116")
 				(pin "3")
 				(pinfunction "Pin_3_3")
 				(pintype "passive")
@@ -7375,8 +7533,8 @@
 			(class "Default")
 			(node
 				(ref "J114")
-				(pin "4")
-				(pinfunction "Pin_4_4")
+				(pin "3")
+				(pinfunction "Pin_3_3")
 				(pintype "passive")
 			)
 			(node
@@ -7390,9 +7548,9 @@
 			(name "/keyboard/BTNs9")
 			(class "Default")
 			(node
-				(ref "J113")
-				(pin "1")
-				(pinfunction "Pin_1_1")
+				(ref "J116")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
@@ -7406,9 +7564,9 @@
 			(name "/keyboard/BTNs10")
 			(class "Default")
 			(node
-				(ref "J113")
-				(pin "2")
-				(pinfunction "Pin_2_2")
+				(ref "J114")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
@@ -7422,7 +7580,7 @@
 			(name "/keyboard/BTNs11")
 			(class "Default")
 			(node
-				(ref "J113")
+				(ref "J115")
 				(pin "3")
 				(pinfunction "Pin_3_3")
 				(pintype "passive")
@@ -8083,16 +8241,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C103")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C104")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "C105")
 				(pin "2")
 				(pintype "passive")
@@ -8140,6 +8288,12 @@
 			(node
 				(ref "C209")
 				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
 				(pintype "passive")
 			)
 			(node
@@ -8312,6 +8466,16 @@
 			(name "GND_T")
 			(class "Default")
 			(node
+				(ref "C103")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C104")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "J113")
 				(pin "4")
 				(pinfunction "Pin_4_4")
@@ -8386,6 +8550,22 @@
 		)
 		(net
 			(code "48")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "49")
 			(name "Net-(R110-Pad1)")
 			(class "Default")
 			(node
@@ -8406,7 +8586,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "50")
 			(name "Net-(R111-Pad1)")
 			(class "Default")
 			(node
@@ -8427,7 +8607,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "51")
 			(name "Net-(R112-Pad1)")
 			(class "Default")
 			(node
@@ -8448,7 +8628,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "52")
 			(name "Net-(R113-Pad1)")
 			(class "Default")
 			(node
@@ -8469,7 +8649,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "53")
 			(name "Net-(R114-Pad1)")
 			(class "Default")
 			(node
@@ -8490,7 +8670,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "54")
 			(name "Net-(R115-Pad1)")
 			(class "Default")
 			(node
@@ -8511,7 +8691,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "55")
 			(name "Net-(R116-Pad1)")
 			(class "Default")
 			(node
@@ -8532,7 +8712,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "56")
 			(name "Net-(R117-Pad1)")
 			(class "Default")
 			(node
@@ -8553,7 +8733,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "57")
 			(name "Net-(R118-Pad1)")
 			(class "Default")
 			(node
@@ -8574,7 +8754,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "58")
 			(name "Net-(R119-Pad1)")
 			(class "Default")
 			(node
@@ -8595,7 +8775,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "59")
 			(name "Net-(R120-Pad1)")
 			(class "Default")
 			(node
@@ -8616,7 +8796,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "60")
 			(name "Net-(R121-Pad1)")
 			(class "Default")
 			(node
@@ -8637,7 +8817,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "61")
 			(name "Net-(R201-Pad1)")
 			(class "Default")
 			(node
@@ -8652,7 +8832,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "62")
 			(name "Net-(R202-Pad1)")
 			(class "Default")
 			(node
@@ -8667,7 +8847,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "63")
 			(name "Net-(R203-Pad1)")
 			(class "Default")
 			(node
@@ -8692,7 +8872,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "64")
 			(name "Net-(U101-Pad1)")
 			(class "Default")
 			(node
@@ -8722,7 +8902,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "65")
 			(name "Net-(U102-Pad7)")
 			(class "Default")
 			(node
@@ -8737,7 +8917,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "66")
 			(name "Net-(U103-DS)")
 			(class "Default")
 			(node
@@ -8758,7 +8938,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "67")
 			(name "Net-(U103-Q7)")
 			(class "Default")
 			(node
@@ -8775,7 +8955,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "68")
 			(name "Net-(U108-D)")
 			(class "Default")
 			(node
@@ -8791,7 +8971,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "69")
 			(name "Net-(U109-Tc)")
 			(class "Default")
 			(node
@@ -8807,7 +8987,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "70")
 			(name "VCC")
 			(class "Default")
 			(node
@@ -8817,16 +8997,6 @@
 			)
 			(node
 				(ref "C102")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C103")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C104")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -8942,6 +9112,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U101")
 				(pin "8")
 				(pinfunction "VCC_8")
@@ -9021,9 +9196,19 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "71")
 			(name "VCC_T")
 			(class "Default")
+			(node
+				(ref "C103")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C104")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "J114")
 				(pin "1")
@@ -9110,7 +9295,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "72")
 			(name "unconnected-(U103-~{Q7}-Pad7)")
 			(class "Default")
 			(node
@@ -9121,7 +9306,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "73")
 			(name "unconnected-(U104-~{Q7}-Pad7)")
 			(class "Default")
 			(node
@@ -9132,7 +9317,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "74")
 			(name "unconnected-(U108-~{Q}-Pad3)")
 			(class "Default")
 			(node
@@ -9143,7 +9328,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "75")
 			(name "unconnected-(U109-Q0-Pad14)")
 			(class "Default")
 			(node
@@ -9154,7 +9339,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "76")
 			(name "unconnected-(U109-Q1-Pad13)")
 			(class "Default")
 			(node
@@ -9165,7 +9350,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "77")
 			(name "unconnected-(U109-Q2-Pad12)")
 			(class "Default")
 			(node
@@ -9176,7 +9361,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "78")
 			(name "unconnected-(U109-Q3-Pad11)")
 			(class "Default")
 			(node
