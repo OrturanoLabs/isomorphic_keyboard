@@ -2320,12 +2320,6 @@
 		(uuid "1adb9c57-7b62-4e7c-a34f-6fae67d4c918")
 	)
 	(junction
-		(at 170.18 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4beb406b-b587-40a3-aa4d-592d740dc774")
-	)
-	(junction
 		(at 195.58 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2336,18 +2330,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8045fb1f-5f22-4b9a-974b-109088675185")
-	)
-	(junction
-		(at 144.78 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "837c158f-7bbb-4c11-8b2f-a720e6f2a336")
-	)
-	(junction
-		(at 170.18 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "86f1c1a3-e332-4781-b7a8-c6f0ee1ad60d")
 	)
 	(junction
 		(at 130.81 58.42)
@@ -2384,12 +2366,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7a74410-d4a7-40ca-895d-a2a0f63fdacd")
-	)
-	(junction
-		(at 144.78 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd9b600e-988d-47be-a82c-5ef93bc541a4")
 	)
 	(wire
 		(pts
@@ -2553,23 +2529,13 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 118.11) (xy 170.18 118.11)
+			(xy 144.78 118.11) (xy 195.58 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "615b9c75-7adc-4714-9fce-afd9d3d96f1e")
-	)
-	(wire
-		(pts
-			(xy 170.18 118.11) (xy 170.18 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69c4a1cc-f5ec-4936-8b4f-edf5206785a7")
 	)
 	(wire
 		(pts
@@ -2593,17 +2559,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 118.11) (xy 144.78 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8521db09-c33d-4028-b5f5-1521f052d2c0")
-	)
-	(wire
-		(pts
-			(xy 170.18 135.89) (xy 144.78 135.89)
+			(xy 144.78 135.89) (xy 195.58 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2643,16 +2599,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 130.81) (xy 170.18 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fb181fc-f0af-420f-bf39-d6a0e615f55d")
-	)
-	(wire
-		(pts
 			(xy 99.06 82.55) (xy 99.06 87.63)
 		)
 		(stroke
@@ -2660,16 +2606,6 @@
 			(type default)
 		)
 		(uuid "a2338dc6-79e3-4e61-b4ad-eeef30209cde")
-	)
-	(wire
-		(pts
-			(xy 195.58 135.89) (xy 170.18 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b10406e6-e11a-4d76-a046-fdffddeca73c")
 	)
 	(wire
 		(pts
@@ -2750,26 +2686,6 @@
 			(type default)
 		)
 		(uuid "d9ff6580-f03b-4809-8774-fcff0778e285")
-	)
-	(wire
-		(pts
-			(xy 144.78 130.81) (xy 144.78 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4ecc435-48a5-4fd0-baac-c98340c98c5b")
-	)
-	(wire
-		(pts
-			(xy 170.18 118.11) (xy 195.58 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eae29ffa-220d-4c1a-93d8-ae2d4e7af994")
 	)
 	(wire
 		(pts
@@ -4389,110 +4305,6 @@
 			(project "tile_18mm_2l"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5/9a558694-86a7-4e5b-949e-b5a09151abcf"
 					(reference "#PWR0168")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 170.18 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5251d97d-59e6-4d3a-af52-e316b9c4f7e6")
-		(property "Reference" "C102"
-			(at 173.99 125.7299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 173.99 128.2699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 171.1452 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 170.18 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung"
-			(at 170.18 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
-			(at 170.18 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "07603267-53ca-40a7-be8f-17e4467d4766")
-		)
-		(pin "1"
-			(uuid "e0e5795a-a6d0-4aad-a0cb-32fd5f0b9457")
-		)
-		(instances
-			(project "tile_18mm_2l"
-				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5/9a558694-86a7-4e5b-949e-b5a09151abcf"
-					(reference "C102")
 					(unit 1)
 				)
 			)
@@ -6261,110 +6073,6 @@
 			(project "tile_18mm_2l"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5/9a558694-86a7-4e5b-949e-b5a09151abcf"
 					(reference "#PWR0151")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 144.78 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "daf76944-d7cc-4333-b7c2-edd464646efb")
-		(property "Reference" "C101"
-			(at 148.59 125.7299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 148.59 128.2699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 145.7452 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 144.78 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung"
-			(at 144.78 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
-			(at 144.78 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "39f3ce9a-c098-4dd1-a49a-3ae2a43b8c48")
-		)
-		(pin "1"
-			(uuid "4bd0bcaa-6604-4462-b426-b7a5068e2aa6")
-		)
-		(instances
-			(project "tile_18mm_2l"
-				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5/9a558694-86a7-4e5b-949e-b5a09151abcf"
-					(reference "C101")
 					(unit 1)
 				)
 			)

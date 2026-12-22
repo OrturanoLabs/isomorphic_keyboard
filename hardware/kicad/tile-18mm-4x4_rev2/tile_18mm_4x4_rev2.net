@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/diego/Documenti/git/isomorphic_keyboard/hardware/kicad/tile-18mm-4x4_rev2/tile_18mm_2l.kicad_sch")
-		(date "2026-12-22T12:54:51")
+		(date "2026-12-22T20:38:45")
 		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
@@ -2908,20 +2908,20 @@
 		)
 		(comp
 			(ref "U109")
-			(value "74HC161")
+			(value "74LVC161")
 			(footprint "Package_SO:TSSOP-16_4.4x5mm_P0.65mm")
-			(datasheet "kicad-embed://74HC161.pdf")
+			(datasheet "kicad-embed://74LVC161.pdf")
 			(fields
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
 					(name "MPN") "SN74HC161DR")
 				(field
-					(name "Link") "https://www.mouser.it/it/ProductDetail/Nexperia/74HC161PW118")
+					(name "Link") "https://www.mouser.it/it/ProductDetail/Nexperia/74LVC161PW118")
 				(field
 					(name "Footprint") "Package_SO:TSSOP-16_4.4x5mm_P0.65mm")
 				(field
-					(name "Datasheet") "kicad-embed://74HC161.pdf")
+					(name "Datasheet") "kicad-embed://74LVC161.pdf")
 				(field
 					(name "Description")
 				)
@@ -2941,7 +2941,7 @@
 			)
 			(property
 				(name "Link")
-				(value "https://www.mouser.it/it/ProductDetail/Nexperia/74HC161PW118")
+				(value "https://www.mouser.it/it/ProductDetail/Nexperia/74LVC161PW118")
 			)
 			(property
 				(name "Sheetname")
@@ -5413,138 +5413,6 @@
 			)
 		)
 		(comp
-			(ref "C101")
-			(value "100n")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
-			(description "Unpolarized capacitor")
-			(fields
-				(field
-					(name "Manufacturer") "Samsung")
-				(field
-					(name "MPN") "CL10B104KB8NNNC")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Unpolarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Samsung")
-			)
-			(property
-				(name "MPN")
-				(value "CL10B104KB8NNNC")
-			)
-			(property
-				(name "Sheetname")
-				(value "power")
-			)
-			(property
-				(name "Sheetfile")
-				(value "power.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/tile/power/")
-				(tstamps "/07e251ec-a89a-41e0-b307-1d6ec78f24c5/9a558694-86a7-4e5b-949e-b5a09151abcf/")
-			)
-			(tstamps "daf76944-d7cc-4333-b7c2-edd464646efb")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C102")
-			(value "100n")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
-			(description "Unpolarized capacitor")
-			(fields
-				(field
-					(name "Manufacturer") "Samsung")
-				(field
-					(name "MPN") "CL10B104KB8NNNC")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Unpolarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Samsung")
-			)
-			(property
-				(name "MPN")
-				(value "CL10B104KB8NNNC")
-			)
-			(property
-				(name "Sheetname")
-				(value "power")
-			)
-			(property
-				(name "Sheetfile")
-				(value "power.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/tile/power/")
-				(tstamps "/07e251ec-a89a-41e0-b307-1d6ec78f24c5/9a558694-86a7-4e5b-949e-b5a09151abcf/")
-			)
-			(tstamps "5251d97d-59e6-4d3a-af52-e316b9c4f7e6")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "C103")
 			(value "4u7")
 			(footprint "Capacitor_SMD:C_0805_2012Metric")
@@ -7647,9 +7515,9 @@
 			(name "/tile/BTNs_L3")
 			(class "Default")
 			(node
-				(ref "J111")
-				(pin "1")
-				(pinfunction "Pin_1_1")
+				(ref "J110")
+				(pin "2")
+				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
@@ -7699,8 +7567,8 @@
 			(class "Default")
 			(node
 				(ref "J110")
-				(pin "2")
-				(pinfunction "Pin_2_2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
 				(pintype "passive")
 			)
 			(node
@@ -7716,8 +7584,8 @@
 			(class "Default")
 			(node
 				(ref "J110")
-				(pin "3")
-				(pinfunction "Pin_3_3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
@@ -7732,9 +7600,9 @@
 			(name "/tile/BTNs_L8")
 			(class "Default")
 			(node
-				(ref "J110")
-				(pin "4")
-				(pinfunction "Pin_4_4")
+				(ref "J109")
+				(pin "1")
+				(pinfunction "Pin_1_1")
 				(pintype "passive")
 			)
 			(node
@@ -7750,8 +7618,8 @@
 			(class "Default")
 			(node
 				(ref "J109")
-				(pin "1")
-				(pinfunction "Pin_1_1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
@@ -7767,8 +7635,8 @@
 			(class "Default")
 			(node
 				(ref "J109")
-				(pin "2")
-				(pinfunction "Pin_2_2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
 				(pintype "passive")
 			)
 			(node
@@ -7783,9 +7651,9 @@
 			(name "/tile/BTNs_L11")
 			(class "Default")
 			(node
-				(ref "J109")
-				(pin "3")
-				(pinfunction "Pin_3_3")
+				(ref "J111")
+				(pin "1")
+				(pinfunction "Pin_1_1")
 				(pintype "passive")
 			)
 			(node
@@ -7817,8 +7685,8 @@
 			(class "Default")
 			(node
 				(ref "J103")
-				(pin "2")
-				(pinfunction "Pin_2_2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
 				(pintype "passive")
 			)
 			(node
@@ -7873,8 +7741,8 @@
 			(class "Default")
 			(node
 				(ref "J103")
-				(pin "3")
-				(pinfunction "Pin_3_3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
@@ -7968,8 +7836,8 @@
 			(class "Default")
 			(node
 				(ref "J101")
-				(pin "4")
-				(pinfunction "Pin_4_4")
+				(pin "5")
+				(pinfunction "Pin_5_5")
 				(pintype "passive")
 			)
 			(node
@@ -7990,8 +7858,8 @@
 			(class "Default")
 			(node
 				(ref "J101")
-				(pin "5")
-				(pinfunction "Pin_5_5")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
@@ -8022,8 +7890,8 @@
 			(class "Default")
 			(node
 				(ref "J104")
-				(pin "5")
-				(pinfunction "Pin_5_5")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
@@ -8064,8 +7932,8 @@
 			(class "Default")
 			(node
 				(ref "J102")
-				(pin "2")
-				(pinfunction "Pin_2_2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
 				(pintype "passive")
 			)
 			(node
@@ -8080,8 +7948,8 @@
 			(class "Default")
 			(node
 				(ref "J102")
-				(pin "3")
-				(pinfunction "Pin_3_3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
@@ -8101,8 +7969,8 @@
 			(class "Default")
 			(node
 				(ref "J102")
-				(pin "4")
-				(pinfunction "Pin_4_4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
@@ -8231,16 +8099,6 @@
 			(name "GND")
 			(class "Default")
 			(node
-				(ref "C101")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C102")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "C105")
 				(pin "2")
 				(pintype "passive")
@@ -8316,8 +8174,8 @@
 			)
 			(node
 				(ref "J103")
-				(pin "4")
-				(pinfunction "Pin_4_4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
@@ -8328,8 +8186,8 @@
 			)
 			(node
 				(ref "J104")
-				(pin "4")
-				(pinfunction "Pin_4_4")
+				(pin "5")
+				(pinfunction "Pin_5_5")
 				(pintype "passive")
 			)
 			(node
@@ -8345,9 +8203,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J111")
-				(pin "4")
-				(pinfunction "Pin_4_4")
+				(ref "J110")
+				(pin "1")
+				(pinfunction "Pin_1_1")
 				(pintype "passive")
 			)
 			(node
@@ -8991,16 +8849,6 @@
 			(name "VCC")
 			(class "Default")
 			(node
-				(ref "C101")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C102")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "C105")
 				(pin "1")
 				(pintype "passive")
@@ -9075,9 +8923,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J110")
-				(pin "1")
-				(pinfunction "Pin_1_1")
+				(ref "J111")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node

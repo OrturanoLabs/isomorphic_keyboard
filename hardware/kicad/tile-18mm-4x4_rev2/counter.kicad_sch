@@ -3011,7 +3011,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74HC161"
+		(property "Value" "74LVC161"
 			(at 193.4367 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3033,7 +3033,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "kicad-embed://74HC161.pdf"
+		(property "Datasheet" "kicad-embed://74LVC161.pdf"
 			(at 195.58 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3077,7 +3077,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.mouser.it/it/ProductDetail/Nexperia/74HC161PW118"
+		(property "Link" "https://www.mouser.it/it/ProductDetail/Nexperia/74LVC161PW118"
 			(at 195.58 109.22 0)
 			(hide yes)
 			(show_name no)
