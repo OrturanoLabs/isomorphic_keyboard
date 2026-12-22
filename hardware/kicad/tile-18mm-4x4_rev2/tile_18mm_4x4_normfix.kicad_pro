@@ -578,7 +578,12 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Interboard",
+        "pattern": "GND_T"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
