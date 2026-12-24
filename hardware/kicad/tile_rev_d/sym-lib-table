@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "isokey") (type "KiCad") (uri "/home/diego/Documenti/git/isomorphic_keyboard/hardware/kicad/lib/isokey.kicad_sym") (options "") (descr ""))
+)
