@@ -1950,6 +1950,133 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "isokey:JP_bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(jumper_pin_groups
+				("1")
+			)
+			(property "Reference" "JP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "JP_bridged"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "bridge"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "JP_bridged_0_1"
+				(polyline
+					(pts
+						(xy 0 2.54) (xy -0.762 3.302) (xy 0 4.064) (xy 0.762 3.302) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "JP_bridged_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -2283,6 +2410,12 @@
 		(uuid "52e2a8c7-db11-42a0-b7e7-e86e3a93a913")
 	)
 	(junction
+		(at 327.66 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5fdcfb40-e960-4a70-806a-46f8dc13ab37")
+	)
+	(junction
 		(at 111.76 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2293,6 +2426,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b67b9e8-61e1-4026-8740-322033a718de")
+	)
+	(junction
+		(at 133.35 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92f8a279-2b7f-4897-abb6-a918e3c4e085")
 	)
 	(junction
 		(at 199.39 73.66)
@@ -2371,6 +2510,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db3ed645-5407-4955-b23b-16b56d7cd7e4")
+	)
+	(junction
+		(at 309.88 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e00931db-bf3b-44e3-9559-4a3646a0e65f")
+	)
+	(junction
+		(at 139.7 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc7b2493-83c5-4dd9-9c15-2f76bc0b55c1")
 	)
 	(no_connect
 		(at 157.48 116.84)
@@ -2798,6 +2949,16 @@
 		)
 		(uuid "3eaca1e0-b751-45cb-8f98-7cbe62957405")
 	)
+	(wire
+		(pts
+			(xy 133.35 123.19) (xy 133.35 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fb1e675-7f01-4ee5-a4dd-2217ea9cd25d")
+	)
 	(bus
 		(pts
 			(xy 243.84 73.66) (xy 246.38 73.66)
@@ -2887,6 +3048,16 @@
 			(type default)
 		)
 		(uuid "48eab4d5-8b75-4eb8-98db-0791c7abc105")
+	)
+	(wire
+		(pts
+			(xy 327.66 187.96) (xy 346.71 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bccd8fb-c900-48cb-8e37-d56beb7d01f2")
 	)
 	(wire
 		(pts
@@ -3040,7 +3211,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 187.96) (xy 346.71 187.96)
+			(xy 323.85 187.96) (xy 327.66 187.96)
 		)
 		(stroke
 			(width 0)
@@ -3350,7 +3521,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 78.74) (xy 133.35 140.97)
+			(xy 133.35 78.74) (xy 133.35 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3550,6 +3721,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 71.12) (xy 135.89 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adf26541-8a4d-487a-89a5-f4921eed0923")
+	)
+	(wire
+		(pts
 			(xy 111.76 208.28) (xy 111.76 238.76)
 		)
 		(stroke
@@ -3690,7 +3871,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 71.12) (xy 135.89 71.12)
+			(xy 157.48 71.12) (xy 139.7 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3960,7 +4141,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 238.76) (xy 309.88 162.56)
+			(xy 309.88 238.76) (xy 309.88 171.45)
 		)
 		(stroke
 			(width 0)
@@ -4047,6 +4228,16 @@
 			(type default)
 		)
 		(uuid "f25ee145-5465-4f39-84ae-b8256f03ab8d")
+	)
+	(wire
+		(pts
+			(xy 309.88 171.45) (xy 309.88 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2b32716-7991-44c2-b121-e93bbea3e885")
 	)
 	(wire
 		(pts
@@ -4491,7 +4682,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04b4c07d-8565-46ad-b162-8d63ed795205")
-		(property "Reference" "#PWR0135"
+		(property "Reference" "#PWR035"
 			(at 339.09 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4549,9 +4740,88 @@
 			(uuid "277ebca3-77d7-4c12-8f0a-38962d283773")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0135")
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "isokey:JP_bridged")
+		(at 139.7 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "09771b8a-1b1d-408c-8b63-39461220bbd2")
+		(property "Reference" "JP2"
+			(at 142.24 66.5479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "JP_bridged"
+			(at 142.24 69.0879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "isokey:JP_0603_bridged"
+			(at 144.78 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "bridge"
+			(at 139.7 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae679819-3b6d-454b-8691-23aa5bf29152")
+		)
+		(instances
+			(project "tile_rev_d"
+				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -4569,7 +4839,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e5982d0-672f-4b0e-87af-45577ac4b740")
-		(property "Reference" "U106"
+		(property "Reference" "U6"
 			(at 266.7 200.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4682,9 +4952,9 @@
 			(uuid "396f57df-4954-4424-8253-b9db05488fc5")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "U106")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -4702,7 +4972,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1744dc9c-3763-4b62-be84-55f26db5f723")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR020"
 			(at 99.06 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4760,9 +5030,9 @@
 			(uuid "4878f37a-8db9-415a-ae96-47c1725f2c27")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0120")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -4780,7 +5050,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1af47b47-df4f-43e8-89e5-042f0a831c8d")
-		(property "Reference" "#PWR0124"
+		(property "Reference" "#PWR024"
 			(at 147.32 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4838,9 +5108,9 @@
 			(uuid "cf52ff7f-7f08-41f8-981f-16d4e35b68b8")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0124")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -4858,7 +5128,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21187ea5-d013-44d7-b23d-0c5cdb17765c")
-		(property "Reference" "R207"
+		(property "Reference" "R6"
 			(at 114.3 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4942,9 +5212,88 @@
 			(uuid "8756de97-d592-4eb2-b9e6-948029a6b3c9")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R207")
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "isokey:JP_bridged")
+		(at 327.66 187.96 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2127724e-9b7d-4014-8416-1694f74a944f")
+		(property "Reference" "JP3"
+			(at 330.2 189.9919 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "JP_bridged"
+			(at 330.2 192.5319 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "isokey:JP_0603_bridged"
+			(at 322.58 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "bridge"
+			(at 327.66 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aea5d2b6-2f02-4469-a493-daab0ddeb49b")
+		)
+		(instances
+			(project "tile_rev_d"
+				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
+					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -4962,7 +5311,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2561d2b4-4942-4f1c-bc87-db33f3d9d28f")
-		(property "Reference" "U104"
+		(property "Reference" "U4"
 			(at 243.84 103.632 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5097,9 +5446,9 @@
 			(uuid "fa6aec3a-8b76-4153-8241-22a215f823bc")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "U104")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -5117,7 +5466,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "267a1f8f-449b-4edf-995a-ac0231315b19")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR017"
 			(at 44.45 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -5175,9 +5524,9 @@
 			(uuid "28698bb2-c6c7-42a4-ab4f-2d4a4f48aaad")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0117")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -5195,7 +5544,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "390a4fc5-d060-4176-bc7c-913dd62222f4")
-		(property "Reference" "R105"
+		(property "Reference" "R8"
 			(at 143.51 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5279,9 +5628,9 @@
 			(uuid "2b89d6d5-6b8f-4863-9fcc-b589f0e45173")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R105")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -5299,7 +5648,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "39e8885c-6488-458f-9e11-e33554a17451")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR030"
 			(at 250.19 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -5357,9 +5706,9 @@
 			(uuid "c5a2c48a-d688-4eae-9b5a-45fcc1d4d963")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0130")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -5377,7 +5726,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ea9c6d2-56e4-4dc3-9b7b-582e1ad73209")
-		(property "Reference" "#PWR0121"
+		(property "Reference" "#PWR021"
 			(at 116.84 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -5435,9 +5784,9 @@
 			(uuid "b6fa1602-40ea-4763-9347-28e7abb8d72e")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0121")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -5455,7 +5804,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3fa1c47b-d65c-4290-a54b-aed47650d6b6")
-		(property "Reference" "U105"
+		(property "Reference" "U5"
 			(at 274.32 168.5446 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5554,9 +5903,9 @@
 			(uuid "53a89e46-d3f7-419b-b3ce-7a7977acacda")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "U105")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -5574,7 +5923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a19d8df-cd0d-4b35-8f22-a24cdd58bbb2")
-		(property "Reference" "R106"
+		(property "Reference" "R9"
 			(at 240.03 227.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5658,9 +6007,88 @@
 			(uuid "69b6edab-5589-46f6-a2aa-8db2ad74ba4b")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R106")
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "isokey:JP_bridged")
+		(at 309.88 171.45 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a9f0534-2170-4ce3-8ea3-93ac4c594d04")
+		(property "Reference" "JP12"
+			(at 314.96 170.1799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "JP_bridged"
+			(at 314.96 172.7199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "isokey:JP_0603_bridged"
+			(at 309.88 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "bridge"
+			(at 309.88 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a545e3d-a1d3-4cd5-9ca9-8ff4a415e4db")
+		)
+		(instances
+			(project "tile_rev_d"
+				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
+					(reference "JP12")
 					(unit 1)
 				)
 			)
@@ -5678,7 +6106,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f1a932e-ff71-4de3-a0d6-b23fc1281a25")
-		(property "Reference" "R109"
+		(property "Reference" "R15"
 			(at 330.2 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5762,9 +6190,9 @@
 			(uuid "eacd9619-4f7c-4ad0-9a60-bbc98d9c0862")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R109")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -5782,7 +6210,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4fed5a55-537e-4e26-bf05-dd17432090b4")
-		(property "Reference" "R202"
+		(property "Reference" "R12"
 			(at 300.99 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5866,9 +6294,9 @@
 			(uuid "0d6014ab-bb16-4c6d-a62c-7f1a8922a963")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R202")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5886,7 +6314,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "505454fc-b5b2-4ebc-b2d6-3863afa6f70f")
-		(property "Reference" "R201"
+		(property "Reference" "R1"
 			(at 27.94 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5970,9 +6398,9 @@
 			(uuid "bc855ff1-4778-4a1c-b524-56341d067b28")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R201")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -5990,7 +6418,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5104449c-9e4e-4732-9d06-a4f1741bbd34")
-		(property "Reference" "R203"
+		(property "Reference" "R2"
 			(at 35.56 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6074,9 +6502,9 @@
 			(uuid "16aecae7-6845-425a-b1db-0955aad9fd57")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R203")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -6094,7 +6522,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52ab5b25-0737-497d-ba94-d889e5580ba6")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR019"
 			(at 88.9 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -6152,9 +6580,9 @@
 			(uuid "9f9adc6e-8e0c-4d28-b3e7-b7151c6e639d")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0119")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -6172,7 +6600,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5bb456ec-81be-40d8-90ee-786f70bde60b")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR031"
 			(at 269.24 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6230,9 +6658,9 @@
 			(uuid "c5348a0b-3189-492c-884b-d0aaaea162b3")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0131")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -6249,7 +6677,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6896a9e0-80c7-4ad4-9788-6538bb862fd2")
-		(property "Reference" "U102"
+		(property "Reference" "U2"
 			(at 119.126 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6362,9 +6790,9 @@
 			(uuid "d5f8e183-275e-437e-8860-080274d60872")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "U102")
+					(reference "U2")
 					(unit 2)
 				)
 			)
@@ -6382,7 +6810,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6deeb912-b84e-426f-b251-bff7e4a6d8a3")
-		(property "Reference" "R205"
+		(property "Reference" "R16"
 			(at 349.25 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6466,9 +6894,9 @@
 			(uuid "7d2b90cc-359c-4b25-9a1d-f94c926d3e6e")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R205")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -6486,7 +6914,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6ea515b2-66d7-4b08-a477-f88abfd6ffff")
-		(property "Reference" "R107"
+		(property "Reference" "R10"
 			(at 251.46 227.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6570,9 +6998,9 @@
 			(uuid "b82ca626-2572-43c2-a8a0-488c615022b2")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R107")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -6590,7 +7018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "76058348-a39d-4438-9ba3-d26631c798be")
-		(property "Reference" "R101"
+		(property "Reference" "R3"
 			(at 46.99 199.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6674,9 +7102,9 @@
 			(uuid "ebdbea88-d978-4429-a988-1cc4ff79f08e")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R101")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -6694,7 +7122,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ba48c22-c9e2-46dc-9385-a97b0c6945db")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR029"
 			(at 248.92 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -6752,9 +7180,9 @@
 			(uuid "dbabaab8-9cbe-4a3e-a582-23201aba60be")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0129")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -6772,7 +7200,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d4012f8-1298-443c-a07c-ee49d2258bc7")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR026"
 			(at 195.58 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6830,9 +7258,9 @@
 			(uuid "c5348a0b-3189-492c-884b-d0aaaea162b4")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0126")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -6850,7 +7278,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b037ca2-9aa6-468e-9866-f72dc338a43b")
-		(property "Reference" "#PWR0122"
+		(property "Reference" "#PWR022"
 			(at 140.97 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6908,9 +7336,9 @@
 			(uuid "c768f83f-9cd4-4cd4-b086-4f8a9fa2b1f4")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0122")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -6928,7 +7356,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d92e52b-94b7-40bd-96c6-e8808cdf9788")
-		(property "Reference" "#PWR0132"
+		(property "Reference" "#PWR032"
 			(at 270.51 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -6986,9 +7414,9 @@
 			(uuid "c22c5e91-bdc3-42de-a076-477d27499cdb")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0132")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -7006,7 +7434,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99236d54-d20e-4c44-b6ad-a9760a5d30ff")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR027"
 			(at 220.98 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7064,9 +7492,9 @@
 			(uuid "cf52ff7f-7f08-41f8-981f-16d4e35b68b9")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0127")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -7084,7 +7512,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c75d28c-1e2c-4be6-bb7b-bf611ae01a8b")
-		(property "Reference" "#PWR0133"
+		(property "Reference" "#PWR033"
 			(at 326.39 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7142,9 +7570,9 @@
 			(uuid "b3f611bf-ff7a-4535-b3c9-f9604a281a50")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0133")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -7162,7 +7590,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a15cd799-83b5-4e60-be9b-0f4d3c8c464a")
-		(property "Reference" "R108"
+		(property "Reference" "R14"
 			(at 328.93 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7246,9 +7674,9 @@
 			(uuid "51b11e40-e905-4922-8e07-b157616eea48")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R108")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -7266,7 +7694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a605afc1-6f85-48c9-92e6-5538450cb41f")
-		(property "Reference" "R104"
+		(property "Reference" "R7"
 			(at 119.38 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7350,9 +7778,9 @@
 			(uuid "4e83d737-496a-4cf0-969c-894ac6c51074")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R104")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -7370,7 +7798,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b48ad9be-31c1-4587-a10d-217481f4f7e2")
-		(property "Reference" "#PWR0118"
+		(property "Reference" "#PWR018"
 			(at 63.5 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7428,9 +7856,9 @@
 			(uuid "ffe5e38c-a6f2-4dfa-8f10-b402f38c9383")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0118")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -7448,7 +7876,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6f04eb7-497d-4d6b-8693-ef0afe78fe70")
-		(property "Reference" "R102"
+		(property "Reference" "R4"
 			(at 66.04 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7532,9 +7960,9 @@
 			(uuid "c32c1582-a2f9-4336-b661-21d67812cd2e")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R102")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -7552,7 +7980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5fbeb48-6d61-4fcb-bfc3-1b35300b92dd")
-		(property "Reference" "U103"
+		(property "Reference" "U3"
 			(at 170.18 103.632 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7687,9 +8115,9 @@
 			(uuid "6bb4f871-f484-4916-8f3e-6abc8981d18f")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "U103")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -7707,7 +8135,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0fe0bcd-14eb-4b26-9f6b-542a13780ebf")
-		(property "Reference" "R103"
+		(property "Reference" "R5"
 			(at 91.44 220.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7791,9 +8219,9 @@
 			(uuid "ec92ef7a-edc6-42a1-9a62-4db0b018c3b9")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R103")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -7811,7 +8239,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d180d924-3869-4146-bfd9-1a1d7737d95d")
-		(property "Reference" "U107"
+		(property "Reference" "U7"
 			(at 292.608 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7924,9 +8352,9 @@
 			(uuid "89e6ef1e-314f-427e-bb06-3f6ef8f121d9")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "U107")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -7944,7 +8372,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2eec6bc-738d-43f6-9dfc-e7f894cc4038")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR025"
 			(at 162.56 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -8002,9 +8430,9 @@
 			(uuid "7cc00dfd-9b6b-49b5-8dd5-9682ba166f8b")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0125")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -8022,7 +8450,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d944d148-1ddf-42d6-b44b-8aacb9aece13")
-		(property "Reference" "#PWR0134"
+		(property "Reference" "#PWR034"
 			(at 327.66 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8080,9 +8508,88 @@
 			(uuid "06ec187f-b340-4587-bc6c-36549284c3b4")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0134")
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "isokey:JP_bridged")
+		(at 133.35 123.19 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "da8dd1d5-c3dd-4cef-bfd2-3f3524ca556b")
+		(property "Reference" "JP1"
+			(at 138.43 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "JP_bridged"
+			(at 138.43 124.4599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "isokey:JP_0603_bridged"
+			(at 133.35 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "bridge"
+			(at 133.35 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63af9384-349d-41d4-a795-a8c1d1fdb4e8")
+		)
+		(instances
+			(project "tile_rev_d"
+				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -8099,7 +8606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e2fc3b05-1d3f-4b29-886f-464636700208")
-		(property "Reference" "U101"
+		(property "Reference" "U1"
 			(at 63.5 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8210,9 +8717,9 @@
 			(uuid "01a43c9e-f09c-4c7f-b30d-f229079e4776")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "U101")
+					(reference "U1")
 					(unit 2)
 				)
 			)
@@ -8230,7 +8737,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e503bfb2-a693-4e7b-bcf3-1d4d2161fb86")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR028"
 			(at 237.49 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -8288,9 +8795,9 @@
 			(uuid "3c9edaca-6bc9-4049-8d58-a4af26b97e13")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0128")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -8307,7 +8814,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb99dabc-e904-457c-a02d-c128b8b850c2")
-		(property "Reference" "U101"
+		(property "Reference" "U1"
 			(at 78.994 148.082 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8418,9 +8925,9 @@
 			(uuid "01a43c9e-f09c-4c7f-b30d-f229079e4778")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "U101")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -8438,7 +8945,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed353e9b-96fe-4331-b09e-f8ef32d13c50")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR023"
 			(at 144.78 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -8496,9 +9003,9 @@
 			(uuid "0a3018b9-de34-4ad3-ae49-4db2968eace1")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "#PWR0123")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -8516,7 +9023,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f14798a3-7127-492c-b11f-dc5a9a4e56a7")
-		(property "Reference" "U107"
+		(property "Reference" "U7"
 			(at 313.69 56.642 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8629,10 +9136,89 @@
 			(uuid "89e6ef1e-314f-427e-bb06-3f6ef8f121da")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "U107")
+					(reference "U7")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "isokey:JP_bridged")
+		(at 327.66 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f83aa1ad-18f7-4517-8fd9-4c0795ea66eb")
+		(property "Reference" "JP4"
+			(at 330.2 183.3879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "JP_bridged"
+			(at 330.2 185.9279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "isokey:JP_0603_bridged"
+			(at 332.74 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "bridge"
+			(at 327.66 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d40bb14e-b290-40f1-a700-da6ee35af299")
+		)
+		(instances
+			(project "tile_rev_d"
+				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
+					(reference "JP4")
+					(unit 1)
 				)
 			)
 		)
@@ -8649,7 +9235,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8d5eaa6-74c5-42f8-9db4-08bdd86523e6")
-		(property "Reference" "R204"
+		(property "Reference" "R11"
 			(at 276.86 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8733,9 +9319,9 @@
 			(uuid "ddf42e49-5cda-4e75-922b-d75a57d7d13f")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R204")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -8753,7 +9339,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd03d969-c64f-4a84-81f3-bde43ffe2a8e")
-		(property "Reference" "R206"
+		(property "Reference" "R13"
 			(at 312.42 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8837,9 +9423,9 @@
 			(uuid "54f9df8a-682a-43ef-bec6-e8065ac018c9")
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
-					(reference "R206")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -8924,7 +9510,7 @@
 			)
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
 					(page "3")
 				)
@@ -8970,7 +9556,7 @@
 			)
 		)
 		(instances
-			(project "tile_18mm_2l"
+			(project "tile_rev_d"
 				(path "/2a6329ec-b0e8-4012-8f5a-476608b8b2cc/07e251ec-a89a-41e0-b307-1d6ec78f24c5"
 					(page "5")
 				)

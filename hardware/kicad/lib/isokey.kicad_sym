@@ -15,6 +15,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
+		(jumper_pin_groups
+			("1")
+		)
 		(property "Reference" "JP"
 			(at 0 6.858 0)
 			(show_name no)

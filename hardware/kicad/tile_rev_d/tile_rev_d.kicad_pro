@@ -516,7 +516,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "tile_18mm_4x4_normfix.kicad_pro",
+    "filename": "tile_rev_d.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -725,15 +725,36 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "tile_18mm_4x4_coupled_c3_place_krt_routed.kicad_pro",
-        "name": "tile_18mm_2l",
+        "filename": "tile_rev_d.kicad_sch",
+        "name": "tile_rev_d",
         "uuid": "2a6329ec-b0e8-4012-8f5a-476608b8b2cc"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG1-4,#PWR1-70,#PWR170,C1-12,D1,H1-4,J1-12,JP1-12,R1-41,SW1-12,U1-9",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "2a6329ec-b0e8-4012-8f5a-476608b8b2cc",
+      "tile_rev_d"
+    ],
+    [
+      "07e251ec-a89a-41e0-b307-1d6ec78f24c5",
+      "tile"
+    ],
+    [
+      "41fc8254-caa5-4a09-ad79-5b9ed9e5d35c",
+      "counter"
+    ],
+    [
+      "bfeae2e3-b46a-4fd7-b5de-f5f4e05399fc",
+      "keyboard"
+    ],
+    [
+      "9a558694-86a7-4e5b-949e-b5a09151abcf",
+      "power"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
